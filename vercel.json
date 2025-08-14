@@ -1,0 +1,162 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "**/*",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/main-2025",
+      "dest": "/page62564271.html"
+    },
+    {
+      "src": "/main-2025/",
+      "dest": "/page62564271.html"
+    },
+    {
+      "src": "/footer",
+      "dest": "/page62701903.html"
+    },
+    {
+      "src": "/footer/",
+      "dest": "/page62701903.html"
+    },
+    {
+      "src": "/expo25",
+      "dest": "/page62728207.html"
+    },
+    {
+      "src": "/expo25/",
+      "dest": "/page62728207.html"
+    },
+    {
+      "src": "/forum25",
+      "dest": "/page62731015.html"
+    },
+    {
+      "src": "/forum25/",
+      "dest": "/page62731015.html"
+    },
+    {
+      "src": "/sellers",
+      "dest": "/page64646001.html"
+    },
+    {
+      "src": "/sellers/",
+      "dest": "/page64646001.html"
+    },
+    {
+      "src": "/about-us",
+      "dest": "/page72023891.html"
+    },
+    {
+      "src": "/about-us/",
+      "dest": "/page72023891.html"
+    },
+    {
+      "src": "/news",
+      "dest": "/page72025003.html"
+    },
+    {
+      "src": "/news/",
+      "dest": "/page72025003.html"
+    },
+    {
+      "src": "/faq-v",
+      "dest": "/page72043565.html"
+    },
+    {
+      "src": "/faq-v/",
+      "dest": "/page72043565.html"
+    },
+    {
+      "src": "/contacts",
+      "dest": "/page72044467.html"
+    },
+    {
+      "src": "/contacts/",
+      "dest": "/page72044467.html"
+    },
+    {
+      "src": "/exhibition",
+      "dest": "/page72045069.html"
+    },
+    {
+      "src": "/exhibition/",
+      "dest": "/page72045069.html"
+    },
+    {
+      "src": "/forum",
+      "dest": "/page72046041.html"
+    },
+    {
+      "src": "/forum/",
+      "dest": "/page72046041.html"
+    },
+    {
+      "src": "/texpo-tour",
+      "dest": "/page72195361.html"
+    },
+    {
+      "src": "/texpo-tour/",
+      "dest": "/page72195361.html"
+    },
+    {
+      "src": "/for-participants",
+      "dest": "/page72201079.html"
+    },
+    {
+      "src": "/for-participants/",
+      "dest": "/page72201079.html"
+    },
+    {
+      "src": "/for-visitors",
+      "dest": "/page72207081.html"
+    },
+    {
+      "src": "/for-visitors/",
+      "dest": "/page72207081.html"
+    },
+    {
+      "src": "/privacy",
+      "dest": "/page72209619.html"
+    },
+    {
+      "src": "/privacy/",
+      "dest": "/page72209619.html"
+    },
+    {
+      "src": "/offer",
+      "dest": "/page72209917.html"
+    },
+    {
+      "src": "/offer/",
+      "dest": "/page72209917.html"
+    },
+    {
+      "src": "/",
+      "dest": "/page68764873.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        }
+      ]
+    }
+  ]
+} 

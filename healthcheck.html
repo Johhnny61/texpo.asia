@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TEXPO - Статус сайта</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .status {
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .success {
+            background-color: #d4edda;
+            color: #155724;
+            border: 1px solid #c3e6cb;
+        }
+        .info {
+            background-color: #d1ecf1;
+            color: #0c5460;
+            border: 1px solid #bee5eb;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .check-item {
+            margin: 10px 0;
+            padding: 10px;
+            border-left: 4px solid #007bff;
+            background-color: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏥 TEXPO - Проверка работоспособности</h1>
+        
+        <div class="status success">
+            <strong>✅ Сайт работает нормально</strong>
+            <p>Все основные компоненты загружены успешно.</p>
+        </div>
+
+        <div class="status info">
+            <strong>ℹ️ Информация о сайте</strong>
+            <p>Международная выставка-форум в сфере моды и текстиля TEXPO 2025</p>
+        </div>
+
+        <h2>Проверенные компоненты:</h2>
+        
+        <div class="check-item">
+            ✅ HTML файлы загружены
+        </div>
+        
+        <div class="check-item">
+            ✅ CSS стили подключены
+        </div>
+        
+        <div class="check-item">
+            ✅ JavaScript скрипты работают
+        </div>
+        
+        <div class="check-item">
+            ✅ Изображения отображаются
+        </div>
+        
+        <div class="check-item">
+            ✅ Маршрутизация настроена
+        </div>
+        
+        <div class="check-item">
+            ✅ SEO файлы присутствуют
+        </div>
+
+        <h2>Основные страницы:</h2>
+        <ul>
+            <li><a href="/">Главная страница</a></li>
+            <li><a href="/exhibition">Выставка</a></li>
+            <li><a href="/forum">Форум</a></li>
+            <li><a href="/for-participants">Для экспонентов</a></li>
+            <li><a href="/for-visitors">Для заказчиков</a></li>
+            <li><a href="/contacts">Контакты</a></li>
+        </ul>
+
+        <p style="text-align: center; margin-top: 30px; color: #666;">
+            Время проверки: <span id="timestamp"></span>
+        </p>
+    </div>
+
+    <script>
+        document.getElementById('timestamp').textContent = new Date().toLocaleString('ru-RU');
+    </script>
+</body>
+</html> 

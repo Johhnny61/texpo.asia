@@ -1,0 +1,22 @@
+{
+  "name": "texpo-website",
+  "version": "1.0.0",
+  "description": "TEXPO - Международная выставка-форум в сфере моды и текстиля",
+  "private": true,
+  "scripts": {
+    "build": "echo 'Static site - no build required'",
+    "start": "echo 'Static site - deploy to Vercel'"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "texpo",
+    "exhibition",
+    "fashion",
+    "textile",
+    "static-site"
+  ],
+  "author": "TEXPO Team",
+  "license": "MIT"
+} 
