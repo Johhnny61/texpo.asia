@@ -6,138 +6,138 @@
       "use": "@vercel/static"
     }
   ],
-  "routes": [
+  "rewrites": [
     {
-      "src": "/main-2025",
-      "dest": "/page62564271.html"
+      "source": "/main-2025",
+      "destination": "/page62564271.html"
     },
     {
-      "src": "/main-2025/",
-      "dest": "/page62564271.html"
+      "source": "/main-2025/",
+      "destination": "/page62564271.html"
     },
     {
-      "src": "/footer",
-      "dest": "/page62701903.html"
+      "source": "/footer",
+      "destination": "/page62701903.html"
     },
     {
-      "src": "/footer/",
-      "dest": "/page62701903.html"
+      "source": "/footer/",
+      "destination": "/page62701903.html"
     },
     {
-      "src": "/expo25",
-      "dest": "/page62728207.html"
+      "source": "/expo25",
+      "destination": "/page62728207.html"
     },
     {
-      "src": "/expo25/",
-      "dest": "/page62728207.html"
+      "source": "/expo25/",
+      "destination": "/page62728207.html"
     },
     {
-      "src": "/forum25",
-      "dest": "/page62731015.html"
+      "source": "/forum25",
+      "destination": "/page62731015.html"
     },
     {
-      "src": "/forum25/",
-      "dest": "/page62731015.html"
+      "source": "/forum25/",
+      "destination": "/page62731015.html"
     },
     {
-      "src": "/sellers",
-      "dest": "/page64646001.html"
+      "source": "/sellers",
+      "destination": "/page64646001.html"
     },
     {
-      "src": "/sellers/",
-      "dest": "/page64646001.html"
+      "source": "/sellers/",
+      "destination": "/page64646001.html"
     },
     {
-      "src": "/about-us",
-      "dest": "/page72023891.html"
+      "source": "/about-us",
+      "destination": "/page72023891.html"
     },
     {
-      "src": "/about-us/",
-      "dest": "/page72023891.html"
+      "source": "/about-us/",
+      "destination": "/page72023891.html"
     },
     {
-      "src": "/news",
-      "dest": "/page72025003.html"
+      "source": "/news",
+      "destination": "/page72025003.html"
     },
     {
-      "src": "/news/",
-      "dest": "/page72025003.html"
+      "source": "/news/",
+      "destination": "/page72025003.html"
     },
     {
-      "src": "/faq-v",
-      "dest": "/page72043565.html"
+      "source": "/faq-v",
+      "destination": "/page72043565.html"
     },
     {
-      "src": "/faq-v/",
-      "dest": "/page72043565.html"
+      "source": "/faq-v/",
+      "destination": "/page72043565.html"
     },
     {
-      "src": "/contacts",
-      "dest": "/page72044467.html"
+      "source": "/contacts",
+      "destination": "/page72044467.html"
     },
     {
-      "src": "/contacts/",
-      "dest": "/page72044467.html"
+      "source": "/contacts/",
+      "destination": "/page72044467.html"
     },
     {
-      "src": "/exhibition",
-      "dest": "/page72045069.html"
+      "source": "/exhibition",
+      "destination": "/page72045069.html"
     },
     {
-      "src": "/exhibition/",
-      "dest": "/page72045069.html"
+      "source": "/exhibition/",
+      "destination": "/page72045069.html"
     },
     {
-      "src": "/forum",
-      "dest": "/page72046041.html"
+      "source": "/forum",
+      "destination": "/page72046041.html"
     },
     {
-      "src": "/forum/",
-      "dest": "/page72046041.html"
+      "source": "/forum/",
+      "destination": "/page72046041.html"
     },
     {
-      "src": "/texpo-tour",
-      "dest": "/page72195361.html"
+      "source": "/texpo-tour",
+      "destination": "/page72195361.html"
     },
     {
-      "src": "/texpo-tour/",
-      "dest": "/page72195361.html"
+      "source": "/texpo-tour/",
+      "destination": "/page72195361.html"
     },
     {
-      "src": "/for-participants",
-      "dest": "/page72201079.html"
+      "source": "/for-participants",
+      "destination": "/page72201079.html"
     },
     {
-      "src": "/for-participants/",
-      "dest": "/page72201079.html"
+      "source": "/for-participants/",
+      "destination": "/page72201079.html"
     },
     {
-      "src": "/for-visitors",
-      "dest": "/page72207081.html"
+      "source": "/for-visitors",
+      "destination": "/page72207081.html"
     },
     {
-      "src": "/for-visitors/",
-      "dest": "/page72207081.html"
+      "source": "/for-visitors/",
+      "destination": "/page72207081.html"
     },
     {
-      "src": "/privacy",
-      "dest": "/page72209619.html"
+      "source": "/privacy",
+      "destination": "/page72209619.html"
     },
     {
-      "src": "/privacy/",
-      "dest": "/page72209619.html"
+      "source": "/privacy/",
+      "destination": "/page72209619.html"
     },
     {
-      "src": "/offer",
-      "dest": "/page72209917.html"
+      "source": "/offer",
+      "destination": "/page72209917.html"
     },
     {
-      "src": "/offer/",
-      "dest": "/page72209917.html"
+      "source": "/offer/",
+      "destination": "/page72209917.html"
     },
     {
-      "src": "/",
-      "dest": "/page68764873.html"
+      "source": "/",
+      "destination": "/page68764873.html"
     }
   ],
   "headers": [
