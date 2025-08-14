@@ -138,7 +138,7 @@
   ],
   "headers": [
     {
-      "source": "**/*.html",
+      "source": "/(.*)\\.html",
       "headers": [
         {
           "key": "X-Content-Type-Options",
@@ -159,7 +159,7 @@
       ]
     },
     {
-      "source": "**/*.css",
+      "source": "/(.*)\\.css",
       "headers": [
         {
           "key": "Cache-Control",
@@ -168,7 +168,7 @@
       ]
     },
     {
-      "source": "**/*.js",
+      "source": "/(.*)\\.js",
       "headers": [
         {
           "key": "Cache-Control",
@@ -177,7 +177,7 @@
       ]
     },
     {
-      "source": "**/*.(png|jpg|jpeg|gif|svg|ico|webp)",
+      "source": "/(.*)\\.(png|jpg|jpeg|gif|svg|ico|webp)",
       "headers": [
         {
           "key": "Cache-Control",
