@@ -1,0 +1,64 @@
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
+
+DirectoryIndex page68764873.html
+
+RewriteEngine On
+
+RewriteCond %{HTTP:X-Forwarded-Proto} =http
+RewriteRule ^(.*)$ https://%{HTTP_HOST}/$1 [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME} /robots.txt
+RewriteCond "%{DOCUMENT_ROOT}/robots_%{HTTP_HOST}.txt" -f
+RewriteRule ^(.*)$ robots_%{HTTP_HOST}.txt [NC,L]
+RewriteRule ^main-2025$ page62564271.html [NC]
+RewriteRule ^main-2025/$ page62564271.html [NC]
+
+RewriteRule ^footer$ page62701903.html [NC]
+RewriteRule ^footer/$ page62701903.html [NC]
+
+RewriteRule ^expo25$ page62728207.html [NC]
+RewriteRule ^expo25/$ page62728207.html [NC]
+
+RewriteRule ^forum25$ page62731015.html [NC]
+RewriteRule ^forum25/$ page62731015.html [NC]
+
+RewriteRule ^sellers$ page64646001.html [NC]
+RewriteRule ^sellers/$ page64646001.html [NC]
+
+RewriteRule ^about-us$ page72023891.html [NC]
+RewriteRule ^about-us/$ page72023891.html [NC]
+
+RewriteRule ^news$ page72025003.html [NC]
+RewriteRule ^news/$ page72025003.html [NC]
+
+RewriteRule ^faq-v$ page72043565.html [NC]
+RewriteRule ^faq-v/$ page72043565.html [NC]
+
+RewriteRule ^contacts$ page72044467.html [NC]
+RewriteRule ^contacts/$ page72044467.html [NC]
+
+RewriteRule ^exhibition$ page72045069.html [NC]
+RewriteRule ^exhibition/$ page72045069.html [NC]
+
+RewriteRule ^forum$ page72046041.html [NC]
+RewriteRule ^forum/$ page72046041.html [NC]
+
+RewriteRule ^texpo-tour$ page72195361.html [NC]
+RewriteRule ^texpo-tour/$ page72195361.html [NC]
+
+RewriteRule ^for-participants$ page72201079.html [NC]
+RewriteRule ^for-participants/$ page72201079.html [NC]
+
+RewriteRule ^for-visitors$ page72207081.html [NC]
+RewriteRule ^for-visitors/$ page72207081.html [NC]
+
+RewriteRule ^privacy$ page72209619.html [NC]
+RewriteRule ^privacy/$ page72209619.html [NC]
+
+RewriteRule ^offer$ page72209917.html [NC]
+RewriteRule ^offer/$ page72209917.html [NC]
+
+RewriteRule ^members/ ma_start.html [NC]
+
+
