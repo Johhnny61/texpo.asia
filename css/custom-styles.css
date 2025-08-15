@@ -65,4 +65,13 @@ body {
     height: 0 !important;
     margin: 0 !important;
     padding: 0 !important;
+}
+
+/* Мобайл: убрать белую зону под футером */
+@media (max-width: 640px) {
+    html, body { margin: 0 !important; padding: 0 !important; }
+    #allrecords { padding-bottom: 0 !important; }
+    .t-records { padding-bottom: 0 !important; }
+    .t-records .t-rec { margin-bottom: 0 !important; }
+    .t-records .t-rec:last-child { padding-bottom: 0 !important; }
 } 
