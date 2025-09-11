@@ -195,4 +195,9 @@
       ]
     }
   ]
+  ,
+  "routes": [
+    { "src": "/links", "dest": "/links/index.html" },
+    { "src": "/links/", "dest": "/links/index.html" }
+  ]
 } 
